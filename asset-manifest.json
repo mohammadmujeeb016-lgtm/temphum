@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/temphum/static/css/main.138582e0.css",
+    "main.js": "/temphum/static/js/main.d25cb469.js",
+    "static/js/453.739ec280.chunk.js": "/temphum/static/js/453.739ec280.chunk.js",
+    "index.html": "/temphum/index.html",
+    "main.138582e0.css.map": "/temphum/static/css/main.138582e0.css.map",
+    "main.d25cb469.js.map": "/temphum/static/js/main.d25cb469.js.map",
+    "453.739ec280.chunk.js.map": "/temphum/static/js/453.739ec280.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.138582e0.css",
+    "static/js/main.d25cb469.js"
+  ]
+}
